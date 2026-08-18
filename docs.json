@@ -1,0 +1,85 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "almond",
+  "name": "HistoricVibe",
+  "colors": {
+    "primary": "#0f0f0f",
+    "light": "#ff0033",
+    "dark": "#fc7494"
+  },
+  "favicon": "https://media.brand.dev/e9d57f51-3e89-4354-9bb4-38662a5dcc0e.png",
+  "logo": {
+    "light": "https://media.brand.dev/b444f376-2b94-46d7-a70c-42bd655875fd.svg",
+    "dark": "https://media.brand.dev/b444f376-2b94-46d7-a70c-42bd655875fd.svg"
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Guide",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "daily-workflow",
+              "tools-and-setup"
+            ]
+          },
+          {
+            "group": "Research",
+            "pages": [
+              "research/finding-topics",
+              "research/fact-checking",
+              "research/source-guidelines"
+            ]
+          },
+          {
+            "group": "Script Writing",
+            "pages": [
+              "scripts/long-form-script",
+              "scripts/short-form-script",
+              "scripts/storytelling-tips"
+            ]
+          },
+          {
+            "group": "Video Production",
+            "pages": [
+              "production/recording-and-editing",
+              "production/shorts-production",
+              "production/voiceover-and-music"
+            ]
+          },
+          {
+            "group": "Thumbnails",
+            "pages": [
+              "thumbnails/design-principles",
+              "thumbnails/tools",
+              "thumbnails/templates"
+            ]
+          },
+          {
+            "group": "Publishing",
+            "pages": [
+              "publishing/youtube",
+              "publishing/facebook",
+              "publishing/tiktok",
+              "publishing/scheduling"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "navbar": {
+    "primary": {
+      "type": "button",
+      "label": "Watch on YouTube",
+      "href": "https://www.youtube.com/@HistoricVibe-c5l"
+    }
+  },
+  "footer": {
+    "socials": {
+      "youtube": "https://www.youtube.com/@HistoricVibe-c5l"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "projectType": "general",
+  "projectName": "HistoricVibe",
+  "projectDescription": "A daily history content channel that researches historical topics and publishes 2 short-form and 1 long-form video every day across YouTube, Facebook, and TikTok.",
+  "theme": "almond",
+  "primaryColor": "#0f0f0f",
+  "lightColor": "#ff0033",
+  "darkColor": "#fc7494",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Guide",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "daily-workflow",
+              "tools-and-setup"
+            ]
+          },
+          {
+            "group": "Research",
+            "pages": [
+              "research/finding-topics",
+              "research/fact-checking",
+              "research/source-guidelines"
+            ]
+          },
+          {
+            "group": "Script Writing",
+            "pages": [
+              "scripts/long-form-script",
+              "scripts/short-form-script",
+              "scripts/storytelling-tips"
+            ]
+          },
+          {
+            "group": "Video Production",
+            "pages": [
+              "production/recording-and-editing",
+              "production/shorts-production",
+              "production/voiceover-and-music"
+            ]
+          },
+          {
+            "group": "Thumbnails",
+            "pages": [
+              "thumbnails/design-principles",
+              "thumbnails/tools",
+              "thumbnails/templates"
+            ]
+          },
+          {
+            "group": "Publishing",
+            "pages": [
+              "publishing/youtube",
+              "publishing/facebook",
+              "publishing/tiktok",
+              "publishing/scheduling"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Daily history topic research workflow",
+    "Long-form video script structure",
+    "Short-form (Shorts/Reels/TikTok) script structure",
+    "Thumbnail design for history content",
+    "Multi-platform publishing to YouTube, Facebook, and TikTok",
+    "Content scheduling and consistency guidelines",
+    "Storytelling and engagement techniques for historical topics"
+  ],
+  "publicApiSurface": []
+}
